@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Hussam 👋
 
-<!--
-**HussamChihadeh/HussamChihadeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. student in **Computational Modeling & Simulation** at TU Dresden and research assistant at the Institute for Structural Analysis (ISD).
+I like building things where machine learning and real hardware meet.
 
-Here are some ideas to get you started:
+### Selected projects
+- **Neuromorphic tactile Braille reading** (LASR Lab, TU Dresden). An event-based tactile sensor on a robot arm reads 3D-printed Braille: 99.6% letter accuracy on an unseen board, and 99.6% word accuracy without a spell checker. *Python · PyTorch · event cameras · xArm*
+- **[Cultural QA with LLMs](https://github.com/HussamChihadeh/cultural-qa-llm)**. Cultural question answering with Llama-3-8B: prompting, fine-tuning and reasoning strategies on a Codabench benchmark (team project).
+- **[CMS Car Project](https://github.com/abduABS/CMSCarProject)**. A 2D racing game driven by reinforcement learning (team project, TU Dresden).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+Python · PyTorch · NumPy · Git
+
+📫 [LinkedIn](https://www.linkedin.com/in/hussam-chihadeh-hussamch02)
